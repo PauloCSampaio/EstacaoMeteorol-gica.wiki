@@ -1,0 +1,1 @@
+DESENVOLVIMENTO DE UMA ESTAÇÃO METEOROLÓGICA AUTOMÁTICA PARA MANEJO DE IRRIGAÇÃO: https://periodicos.ufv.br/reveng/article/view/289/217 (agosto/2011)
