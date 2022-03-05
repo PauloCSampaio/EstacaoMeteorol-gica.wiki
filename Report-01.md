@@ -6,4 +6,4 @@ https://docs.google.com/document/d/1brJzRO7zydGK1qIOys21ogYwXcZmcpGy/edit
 Ref. Bibliográficas & Artigos Ciêntificos:
 > DESENVOLVIMENTO DE UMA ESTAÇÃO METEOROLÓGICA AUTOMÁTICA PARA MANEJO DE IRRIGAÇÃO: https://periodicos.ufv.br/reveng/article/view/289/217 (agosto/2011) acesso em 05/03;
 
-> OS OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL (ODS): https://www.piscodeluz.org/desenvolvimento-sustentavel?gclid=CjwKCAiAsYyRBhACEiwAkJFKovgarlZyLirXOPCDRPfEmrOsaX9c2iDYzVCO43WsKSLgOz-AXbuKxxoCbPwQAvD_BwE (março/2022)
+> OS OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL (ODS): https://www.piscodeluz.org/desenvolvimento-sustentavel?gclid=CjwKCAiAsYyRBhACEiwAkJFKovgarlZyLirXOPCDRPfEmrOsaX9c2iDYzVCO43WsKSLgOz-AXbuKxxoCbPwQAvD_BwE (março/2022) acesso em 05/03;
