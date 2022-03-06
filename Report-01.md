@@ -7,7 +7,7 @@ Documento docx v2:
 https://docs.google.com/document/d/16DV7iajDVdFR8b1q0KuncNjZk0V1odLNO6hiVRl_ZCA/edit#
 
 Documento docx v3 (final):
-https://docs.google.com/document/d/1wZVcZFczMckJdAlp2TtPnsF6gbtWelhQUe52Py7x9Lg/edit#
+https://docs.google.com/document/d/1pfDwtTOLIW29V7rZqzmEphNMJ5NGbt13FiwrT8MsUaQ/edit
 ***
 Ref. Bibliográficas & Artigos Ciêntificos:
 > DESENVOLVIMENTO DE UMA ESTAÇÃO METEOROLÓGICA AUTOMÁTICA PARA MANEJO DE IRRIGAÇÃO: https://periodicos.ufv.br/reveng/article/view/289/217 (agosto/2011) acesso em 05/03;
