@@ -7,3 +7,5 @@ Ref. Bibliográficas & Artigos Ciêntificos:
 > DESENVOLVIMENTO DE UMA ESTAÇÃO METEOROLÓGICA AUTOMÁTICA PARA MANEJO DE IRRIGAÇÃO: https://periodicos.ufv.br/reveng/article/view/289/217 (agosto/2011) acesso em 05/03;
 
 > OS OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL (ODS): https://www.piscodeluz.org/desenvolvimento-sustentavel?gclid=CjwKCAiAsYyRBhACEiwAkJFKovgarlZyLirXOPCDRPfEmrOsaX9c2iDYzVCO43WsKSLgOz-AXbuKxxoCbPwQAvD_BwE (março/2022) acesso em 05/03;
+
+> Manejo, eficiência e uso da água em sistemas de irrigação: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/967585/1/Doc206DrEugenio.pdf
