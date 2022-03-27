@@ -1,3 +1,6 @@
+DOCUMENTOS DOCS:
+> Revisão 01: https://docs.google.com/document/d/10MBYdAOnt6aXP3EB7GfvNbPbwCG6taRye0rI_IL4ysg/edit#
+
 ***
 Ref. Bibliográficas & Artigos Ciêntificos:
 
