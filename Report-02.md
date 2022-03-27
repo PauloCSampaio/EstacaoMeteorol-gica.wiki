@@ -1,4 +1,5 @@
-REFERÊNCIAS BIBLIOGRÁFICAS:
+***
+Ref. Bibliográficas & Artigos Ciêntificos:
 
 MARCIAL:
 >https://anaiscbens.emnuvens.com.br/cbens/article/view/651
