@@ -1,5 +1,4 @@
 REFERÊNCIAS BIBLIOGRÁFICAS:
-***
 
 MARCIAL:
 >https://anaiscbens.emnuvens.com.br/cbens/article/view/651
@@ -15,3 +14,5 @@ MARCIAL:
 >http://pnrsolution.org/Datacenter/Vol3/Issue2/64.pdf
 
 >https://anaiscbens.emnuvens.com.br/cbens/article/view/651
+
+***
