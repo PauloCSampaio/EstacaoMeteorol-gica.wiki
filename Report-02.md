@@ -1,2 +1,17 @@
 REFERÊNCIAS BIBLIOGRÁFICAS:
-**
+***
+
+MARCIAL:
+>https://anaiscbens.emnuvens.com.br/cbens/article/view/651
+
+>https://www.sciencedirect.com/science/article/abs/pii/S0022169417302457
+
+>https://www.sciencedirect.com/science/article/pii/S1474706502001407
+
+>https://ieeexplore.ieee.org/abstract/document/7886085
+
+>https://www.int-res.com/abstracts/cr/v11/n1/p19-30
+
+>http://pnrsolution.org/Datacenter/Vol3/Issue2/64.pdf
+
+>https://anaiscbens.emnuvens.com.br/cbens/article/view/651
