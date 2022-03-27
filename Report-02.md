@@ -16,4 +16,7 @@ MARCIAL:
 
 >https://anaiscbens.emnuvens.com.br/cbens/article/view/651
 
+>https://anaiscbens.emnuvens.com.br/cbens/article/view/643/643
+
+>https://www.scielo.br/j/rbef/a/Wfzn8wJVbPssRc9WpYKdxPF/?lang=pt&format=pdf
 ***
